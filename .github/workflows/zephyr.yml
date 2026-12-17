@@ -49,6 +49,7 @@ jobs:
           run: |
             west update -n -o=--depth=1
             west zephyr-export
+            python -m pip install 'setuptools<81'
 
         - name: Run Signature test
           working-directory: zephyr
