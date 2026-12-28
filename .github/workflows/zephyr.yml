@@ -50,6 +50,11 @@ jobs:
             west update -n -o=--depth=1
             west zephyr-export
 
+        - name: Install Twister Python prerequisite
+          run: |
+            /opt/python/venv/bin/python -m pip install 'setuptools<81'
+            /opt/python/venv/bin/python -c 'import pkg_resources'
+
         - name: Run Signature test
           working-directory: zephyr
           run: |
