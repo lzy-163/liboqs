@@ -1,0 +1,9 @@
+name: B2 isolated caller
+on:
+  push:
+    branches: [bfp-scv3-c3de0f1611ab-a]
+permissions:
+  contents: read
+jobs:
+  verify:
+    uses: ./.github/workflows/scorecard.yml
